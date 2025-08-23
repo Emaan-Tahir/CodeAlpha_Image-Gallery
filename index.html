@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Gallery</title>
+<link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+   <nav>
+  <div class="nav-left">
+    <div class="menu-toggle" id="menu-toggle">
+      ☰
+    </div>
+  <ul class="nav-links" id="nav-links">
+  <li><a href="#" data-filter="all" class="active">Home</a></li>
+  <li><a href="#" data-filter="nature">Nature</a></li>
+  <li><a href="#" data-filter="travel">Travel</a></li>
+  <li><a href="#" data-filter="wallpaper">Wallpaper</a></li>
+</ul>
+
+  </div>
+
+  <div class="nav-center">
+    <div class="search-box">
+      <input type="text" placeholder="Search..." />
+      <i class="fas fa-search"></i>
+    </div>
+  </div>
+
+  <div class="nav-right">
+    <div class="logo">Image Gallery</div>
+  </div>
+</nav>
+
+
+<header class="hero">
+  <div class="hero-overlay">
+    <h1>Welcome to My Image Gallery</h1>
+    <p>Discover Nature, Travel & Wallpapers</p>
+    <a href="#gallery" class="hero-btn">Explore Gallery</a>
+  </div>
+</header>
+
+<div id="gallery" class="images">
+  <img src="images/wallpaper3.jpg" alt="Wallpaper" data-category="wallpaper">
+  <img src="images/nature1.jpg" alt="Nature" data-category="nature">
+  <img src="images/nature7.jpg" alt="Nature" data-category="nature">
+  <img src="images/nature8.jpg" alt="Nature" data-category="nature">
+  <img src="images/nature9.jpg" alt="Nature" data-category="nature">
+  <img src="images/nature5.jpg" alt="Nature" data-category="nature">
+  <img src="images/travel1.jpg" alt="Travel" data-category="travel">
+  <img src="images/travel2.jpg" alt="Travel" data-category="travel">
+  <img src="images/wallpaper2.jpg" alt="Wallpaper" data-category="wallpaper">
+  <img src="images/travel5.jpg" alt="Travel" data-category="travel">
+  <img src="images/travel6.jpg" alt="Travel" data-category="travel">
+  <img src="images/travel8.jpg" alt="Travel" data-category="travel">
+  <img src="images/wallpaper.jpg" alt="Wallpaper" data-category="wallpaper">
+  <img src="images/wallpaper5.jpg" alt="Wallpaper" data-category="wallpaper">
+  <img src="images/wallpaper6.jpg" alt="Wallpaper" data-category="wallpaper">
+  <img src="images/wallpaper7.jpg" alt="Wallpaper" data-category="wallpaper">
+</div>
+
+</div>
+<div id="lightbox" class="lightbox">
+  <span class="close">&times;</span>
+  <img class="lightbox-content" id="lightbox-img">
+  <a class="prev">&#10094;</a>
+  <a class="next">&#10095;</a>
+</div>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <h2>ImageGallery</h2>
+      <p>A showcase of beautiful images and creative inspiration.</p>
+    </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 ImageGallery. Demo Website.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
